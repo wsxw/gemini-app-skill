@@ -1,0 +1,6 @@
+.DS_Store
+*.bak
+*.orig.bak
+__pycache__/
+.gemini-task/
+.gemini-worktrees/
